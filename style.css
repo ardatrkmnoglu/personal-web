@@ -18,6 +18,18 @@ h1 {
   font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
+.redesign {
+  text-align: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 0.9em;
+  color: dimgray;
+}
+
+.redesign a {
+  color: rgb(60, 150, 150);
+  font-weight: bold;
+}
+
 .logo {
   max-height: 75px;
 }
